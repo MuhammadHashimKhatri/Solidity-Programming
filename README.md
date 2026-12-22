@@ -1,7 +1,6 @@
-# Solidity-Programming
+# Assignment 02 — Solidity Programming
 Beginner-friendly Student Management Smart Contract built using Solidity and Remix IDE.
 
-# Assignment 02 — Solidity Programming
 
 ## 1. Project Overview
 
